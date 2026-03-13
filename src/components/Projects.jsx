@@ -31,7 +31,7 @@ const Projects = () => {
       description: 'A personal portfolio website built with React and Tailwind CSS',
       image: '/portfolio.png',
       tags: ['React', 'Figma', 'Tailwind'],
-      github: '#',
+      github: 'https://github.com/atsion504-beep/profile',
       live: '#',
     }
   ];
